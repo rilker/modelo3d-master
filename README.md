@@ -42,7 +42,9 @@
 4. Na primeira vez, o programa **já baixa sozinho** a IA 3D recomendada (436 MB). Dá para usar a litofania e o relevo enquanto baixa.
 5. Quando sair uma versão nova, o próprio programa avisa e atualiza com um clique.
 
-<sub>Para conferir o arquivo (SHA-256): `92a8c9c281f33c28fbd355d611e49a256bc85403df9c8b73e8bf669cfd271bc7`</sub>
+🌐 **O teste grátis precisa de internet** ao abrir o programa. Quem já comprou usa normalmente sem internet.
+
+<sub>Para conferir o arquivo (SHA-256): `98683e300f69de8edb1464ba49d054b0b4b095eee1c12809685698abf68dbbd3`</sub>
 
 ---
 
